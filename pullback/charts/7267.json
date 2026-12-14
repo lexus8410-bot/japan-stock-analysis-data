@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "dataset": "pullback_chart",
-  "run_id": "2026-12-11-a515d679fb15",
-  "market_as_of": "2026-12-11",
-  "data_as_of": "2026-12-11",
-  "source_daily_run_id": "2026-12-11T233648-3318694497f1",
-  "source_input_hash": "e8d2592f65efd4c737af5cad82cc5bfd1107b9a599fa218b3f74e2d691d97b2d",
+  "run_id": "2026-12-14-b27c7f8dc0a4",
+  "market_as_of": "2026-12-14",
+  "data_as_of": "2026-12-14",
+  "source_daily_run_id": "2026-12-14T223924-8e9a31c8ca72",
+  "source_input_hash": "775e2fc116644703c48a6f09deb6f1afe0272fcfc918f90ef368d51f7f19768b",
   "policy_version": "pullback-2026-09-22-v1",
   "algorithm_version": "pullback-monitor-1.0.5",
   "price_adjustment": "yahoo_split_adjusted_ohlc_no_dividends",
@@ -14,26 +14,11 @@
   "data_status": "current",
   "reason_codes": [],
   "current": {
-    "date": "2026-12-11",
-    "close": 1800.0
+    "date": "2026-12-14",
+    "close": 1854.5
   },
   "last_known": null,
   "bars": [
-    {
-      "date": "2025-11-17",
-      "open": 1539.0,
-      "high": 1544.0,
-      "low": 1515.0,
-      "close": 1517.0,
-      "volume": 11882000,
-      "sma20": 1569.6,
-      "sma75": 1606.0666666666666,
-      "sma200": 1497.075,
-      "band20_upper": 1596.9407583359166,
-      "band20_lower": 1542.2592416640832,
-      "band200_upper": 1533.529344447889,
-      "band200_lower": 1460.6206555521112
-    },
     {
       "date": "2025-11-18",
       "open": 1512.0,
@@ -3918,12 +3903,33 @@
       "band20_lower": 1777.0499724017602,
       "band200_upper": 1601.730036797653,
       "band200_lower": 1517.329963202347
+    },
+    {
+      "date": "2026-12-14",
+      "open": 1824.5,
+      "high": 1865.0,
+      "low": 1814.0,
+      "close": 1854.5,
+      "volume": 8105000,
+      "sma20": 1809.35,
+      "sma75": 1757.3466666666666,
+      "sma200": 1560.95,
+      "band20_upper": 1842.221454697876,
+      "band20_lower": 1776.4785453021238,
+      "band200_upper": 1604.7786062638347,
+      "band200_lower": 1517.1213937361654
     }
   ],
   "markers": [
     {
       "date": "2026-12-11",
       "kind": "near",
+      "ma_period": 20,
+      "setup_id": "7267-20-2026-12-11-4baafed9e8"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "stabilizing",
       "ma_period": 20,
       "setup_id": "7267-20-2026-12-11-4baafed9e8"
     }

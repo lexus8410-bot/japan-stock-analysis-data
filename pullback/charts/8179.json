@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "dataset": "pullback_chart",
-  "run_id": "2026-12-11-a515d679fb15",
-  "market_as_of": "2026-12-11",
-  "data_as_of": "2026-12-11",
-  "source_daily_run_id": "2026-12-11T233648-3318694497f1",
-  "source_input_hash": "e8d2592f65efd4c737af5cad82cc5bfd1107b9a599fa218b3f74e2d691d97b2d",
+  "run_id": "2026-12-14-b27c7f8dc0a4",
+  "market_as_of": "2026-12-14",
+  "data_as_of": "2026-12-14",
+  "source_daily_run_id": "2026-12-14T223924-8e9a31c8ca72",
+  "source_input_hash": "775e2fc116644703c48a6f09deb6f1afe0272fcfc918f90ef368d51f7f19768b",
   "policy_version": "pullback-2026-09-22-v1",
   "algorithm_version": "pullback-monitor-1.0.5",
   "price_adjustment": "yahoo_split_adjusted_ohlc_no_dividends",
@@ -14,26 +14,11 @@
   "data_status": "current",
   "reason_codes": [],
   "current": {
-    "date": "2026-12-11",
-    "close": 1687.0
+    "date": "2026-12-14",
+    "close": 1719.0
   },
   "last_known": null,
   "bars": [
-    {
-      "date": "2025-11-17",
-      "open": 1328.0,
-      "high": 1337.0,
-      "low": 1309.5,
-      "close": 1316.0,
-      "volume": 780400,
-      "sma20": 1309.85,
-      "sma75": 1345.42,
-      "sma200": 1308.0325,
-      "band20_upper": 1324.9038506378645,
-      "band20_lower": 1294.7961493621353,
-      "band200_upper": 1328.104300850486,
-      "band200_lower": 1287.960699149514
-    },
     {
       "date": "2025-11-18",
       "open": 1326.0,
@@ -3918,12 +3903,33 @@
       "band20_lower": 1637.874,
       "band200_upper": 1429.83055,
       "band200_lower": 1346.53945
+    },
+    {
+      "date": "2026-12-14",
+      "open": 1699.0,
+      "high": 1737.0,
+      "low": 1694.0,
+      "close": 1719.0,
+      "volume": 651300,
+      "sma20": 1680.6,
+      "sma75": 1451.44,
+      "sma200": 1389.395,
+      "band20_upper": 1714.212,
+      "band20_lower": 1646.9879999999998,
+      "band200_upper": 1431.07685,
+      "band200_lower": 1347.71315
     }
   ],
   "markers": [
     {
       "date": "2026-12-10",
       "kind": "near",
+      "ma_period": 20,
+      "setup_id": "8179-20-2026-12-10-368d73548b"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "stabilizing",
       "ma_period": 20,
       "setup_id": "8179-20-2026-12-10-368d73548b"
     }
